@@ -1,0 +1,19 @@
+/* Palette 
+    primary: #38b37b
+    Dark: #2071cf
+    Accent hsl(37, 93%, 54%)
+    Light: #f5f5f5
+
+*/
+
+
+
+body {
+    background-color: #38b37b;
+    /* color: #300f89; */
+}
+
+h1 {
+    color: #0c1015;
+    
+}
