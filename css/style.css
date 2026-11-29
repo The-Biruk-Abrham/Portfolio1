@@ -295,12 +295,33 @@ aside {
     color: #e2e8f0;
 }
 
-#contact {
+#contact,
+#skills {
     background-image: linear-gradient(rgba(18, 36, 29, 0.88), rgba(18, 36, 29, 0.88)), url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
     color: #e2e8f0;
+    border: 1px solid #2d4a3e;
+    border-left: 4px solid hsl(37, 93%, 54%);
+    border-radius: 8px;
+}
+
+#skills h3 {
+    color: #ffffff;
+}
+
+#skills dt {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+#skillChart {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    display: block;
+    margin: 1rem 0;
 }
 
 dialog {
