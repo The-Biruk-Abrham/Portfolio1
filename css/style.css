@@ -1,9 +1,12 @@
+/* ==========================================
+   Portfolio Stylesheet — Biruk Abrham
+   ========================================== */
+
 /* Palette 
     primary: #38b37b
     Dark: #2071cf
     Accent hsl(37, 93%, 54%)
     Light: #f5f5f5
-
 */
 
 
@@ -35,19 +38,60 @@ main {
 
 header {
     text-align: center;
-    padding: 2rem 1rem;
+    padding: 2.5rem 1rem;
+    background-image: url("../images/pattern.png"), linear-gradient(135deg, #10382b, #0b2d42);
+    color: white;
+}
+
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-image: linear-gradient(135deg, #e58731, #b86217);
+    color: #ffffff;
+    display: inline-block;
+    margin: 1rem auto 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+header .btn:hover {
+    background-image: linear-gradient(135deg, #f5953f, #c76f21);
 }
 
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    background-color: #12241d;
+    color: rgba(255, 255, 255, 0.8);
 }
 
 #logo,
 header img {
     display: block;
-    margin: 0 auto 1rem;
+    margin: 0 auto 1.5rem;
+}
+
+#logo {
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 header img {
@@ -128,7 +172,7 @@ mark {
 }
 
 .btn {
-    background-color: #d37a27;
+    background-image: linear-gradient(135deg, #0b6ce4, #084aa0);
     color: #ffffff;
     font-family: inherit; /* buttons do not inherit fonts by default */
     font-size: 1rem;
@@ -136,19 +180,23 @@ mark {
     cursor: pointer;
     padding: 0.6rem 1.2rem;
     margin: 0.5rem 0.25rem 0 0;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .btn:hover {
-    background-color: #1892ae;
+    background-image: linear-gradient(135deg, #187cf4, #0955b7);
 }
 
 .btn-secondary {
-    background-color: #475569;
+    background-image: linear-gradient(135deg, #5b6f84, #3d4c5c);
     color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .btn-secondary:hover {
-    background-color: #334155;
+    background-image: linear-gradient(135deg, #4b5d70, #2e3945);
 }
 
 .card {
@@ -166,6 +214,15 @@ mark {
 
 .card h3 {
     color: #ffffff;
+}
+
+.card img {
+    opacity: 0.88;
+    transition: opacity 0.3s ease;
+}
+
+.card:hover img {
+    opacity: 1;
 }
 
 .card img,
@@ -234,11 +291,38 @@ section, aside {
 
 aside {
     border-left: 6px solid hsl(37, 93%, 54%);
+    background-image: radial-gradient(circle at top left, rgba(211, 122, 39, 0.25), #162822 75%);
+    color: #e2e8f0;
 }
 
 #contact {
+    background-image: linear-gradient(rgba(18, 36, 29, 0.88), rgba(18, 36, 29, 0.88)), url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e2e8f0;
+}
+
+dialog {
     background-color: #162822;
     color: #e2e8f0;
+    border: 1px solid #2d4a3e;
+    border-left: 4px solid hsl(37, 93%, 54%);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+dialog h2 {
+    color: #ffffff;
+}
+
+dialog a {
+    color: #58a6ff;
+}
+
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);   /* blue-tinted dimming */
 }
 
 /* ---------- Combinators ---------- */
