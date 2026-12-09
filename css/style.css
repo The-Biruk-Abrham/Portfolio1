@@ -639,3 +639,111 @@ dl {
 dd {
   margin-left: 0;
 }
+
+/* ---------- Lab 26: Responsive design ---------- */
+img,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+fieldset {
+  min-width: 0;
+}
+
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+@media (max-width: 900px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-text h1,
+  .hero-text .tagline {
+    text-align: center;
+  }
+
+  header .btn {
+    margin: 1rem auto 0;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .project-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem;
+  }
+
+  section,
+  aside {
+    padding: 1rem;
+  }
+
+  nav a {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
+
+@media (pointer: coarse) {
+  .btn,
+  nav a {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #6ea8ff;
+    --primary-dark: #071a2b;
+    --text: #e4e9f0;
+    --muted: #a9b6c6;
+    --bg: #0f1722;
+    --surface: #1b2635;
+    --surface-hover: #243245;
+    --border: #2c3a4d;
+    --table-border: #2c3a4d;
+    --overlay: rgba(15, 23, 34, 0.9);
+    --glow: rgba(211, 122, 39, 0.18);
+  }
+
+  mark {
+    color: var(--text);
+  }
+
+  table {
+    background-color: var(--surface);
+    color: var(--text);
+  }
+
+  tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+}
