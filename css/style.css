@@ -50,13 +50,13 @@ header .tagline {
   color: rgba(255, 255, 255, 0.85);
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
   color: white;
   border-color: rgba(255, 255, 255, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
   background-color: rgba(255, 255, 255, 0.15);
 }
 
@@ -448,4 +448,78 @@ pre {
   color: #001837;
   padding: 1rem;
   overflow: auto;
+}
+
+/* ---------- Lab 22: Position, z-index, centring ---------- */
+body > nav {
+  position: sticky;
+  top: 0;
+  background-color: #0b2d42;
+  text-align: center;
+  padding: 0.5rem;
+  z-index: 100;
+}
+
+nav a:hover {
+  position: relative;
+  top: -3px;
+}
+
+a.back-to-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background-color: hsl(37, 93%, 54%);
+  color: #162822;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 100;
+}
+
+.card {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background-color: hsl(37, 93%, 54%);
+  color: #162822;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+}
+
+.thanks-page {
+  position: relative;
+  min-height: 60vh;
+}
+
+.thanks-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 420px;
+  padding: 2rem;
+  background-color: #162822;
+  color: #e2e8f0;
+  border: 1px solid #2d4a3e;
+  border-left: 4px solid hsl(37, 93%, 54%);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.thanks-box h1 {
+  color: #ffffff;
+}
+
+.thanks-box a:link,
+.thanks-box a:visited {
+  color: #58a6ff;
 }

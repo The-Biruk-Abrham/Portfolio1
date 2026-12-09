@@ -16,7 +16,7 @@
 </head>
 <body>
 
-    <header>
+    <header id="top">
         <h1>Biruk Abrham</h1>
         <img src="images/profile.jpg" alt="Portrait of Biruk Abrham smiling" title="Biruk Abrham" width="200" height="200">
         <p class="tagline">3rd-year Software Engineering student at AASTU.</p>
@@ -43,15 +43,16 @@
             ctx.textBaseline = 'middle';
             ctx.fillText('BA', 50, 50);
         </script>
+    </header>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-            <a href="projects.html">All Projects</a>
-        </nav>    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="projects.html">All Projects</a>
+    </nav>
 
     <main>
         <section id="about">
@@ -179,7 +180,7 @@
             </article>
 
             <article class="card">
-                <h3>Library Management System</h3>
+                <h3>Library Management System <span class="badge">New</span></h3>
                 <img class="screenshot" src="images/project-library.png" alt="Screenshot of the Library Management System console" width="400" height="250">
                 <p>A console program for borrowing and returning books.</p>
             </article>
@@ -372,6 +373,8 @@ int main() {
         <p>&copy; 2026 Biruk Abrham. All rights reserved.</p>
         <p>Last updated: <time datetime="2026-11-05">November 2026</time>.</p>
     </footer>
+
+    <a href="#top" class="back-to-top">↑ Top</a>
 
 </body>
 </html>
