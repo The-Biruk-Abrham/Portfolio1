@@ -523,3 +523,75 @@ a.back-to-top {
 .thanks-box a:visited {
   color: #58a6ff;
 }
+
+/* ---------- Lab 23: Flexbox ---------- */
+header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+#logo,
+header img {
+  margin: 0;
+}
+
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+  text-align: left;
+}
+
+.hero-text h1 {
+  margin: 0 0 0.5rem;
+}
+
+header .btn {
+  margin: 1rem 0 0;
+}
+
+body > nav {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.contact-links p {
+  margin: 0;
+  padding: 0.4rem 0.8rem;
+  background-color: #1c332b;
+  border: 1px solid #2d4a3e;
+  border-radius: 6px;
+}
+
+.contact-links a:link,
+.contact-links a:visited {
+  color: #58a6ff;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
