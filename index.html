@@ -86,116 +86,127 @@
 
         <section id="skills">
             <h2>Skills</h2>
-            <ul>
-                <li>Programming Languages
+            <div class="skills-grid">
+                <div>
                     <ul>
-                        <li>Python</li>
-                        <li>C++</li>
-                        <li>Java</li>
+                        <li>Programming Languages
+                            <ul>
+                                <li>Python</li>
+                                <li>C++</li>
+                                <li>Java</li>
+                            </ul>
+                        </li>
+                        <li>Web Development
+                            <ul>
+                                <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                                <li>CSS (learning)</li>
+                                <li>JavaScript (next)</li>
+                            </ul>
+                        </li>
+                        <li>Soft Skills
+                            <ul>
+                                <li>Teamwork</li>
+                                <li>Presenting</li>
+                            </ul>
+                        </li>
                     </ul>
-                </li>
-                <li>Web Development
-                    <ul>
-                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                        <li>CSS (learning)</li>
-                        <li>JavaScript (next)</li>
-                    </ul>
-                </li>
-                <li>Soft Skills
-                    <ul>
-                        <li>Teamwork</li>
-                        <li>Presenting</li>
-                    </ul>
-                </li>
-            </ul>
+                </div>
 
-            <h3>Skill Levels</h3>
-            <p class="skill-row">
-                <label for="lvl-html">HTML</label>
-                <meter id="lvl-html" value="0.85" min="0" max="1">85%</meter>
-            </p>
-            <p class="skill-row">
-                <label for="lvl-python">Python</label>
-                <meter id="lvl-python" value="0.75" min="0" max="1">75%</meter>
-            </p>
-            <p class="skill-row">
-                <label for="lvl-cpp">C++</label>
-                <meter id="lvl-cpp" value="0.70" min="0" max="1">70%</meter>
-            </p>
-            <p class="skill-row">
-                <label for="lvl-js">JavaScript</label>
-                <meter id="lvl-js" value="0.25" min="0" max="1" low="0.3" high="0.7" optimum="1">25%</meter>
-            </p>
+                <div>
+                    <h3>Skill Levels</h3>
+                    <p class="skill-row">
+                        <label for="lvl-html">HTML</label>
+                        <meter id="lvl-html" value="0.85" min="0" max="1">85%</meter>
+                    </p>
+                    <p class="skill-row">
+                        <label for="lvl-python">Python</label>
+                        <meter id="lvl-python" value="0.75" min="0" max="1">75%</meter>
+                    </p>
+                    <p class="skill-row">
+                        <label for="lvl-cpp">C++</label>
+                        <meter id="lvl-cpp" value="0.70" min="0" max="1">70%</meter>
+                    </p>
+                    <p class="skill-row">
+                        <label for="lvl-js">JavaScript</label>
+                        <meter id="lvl-js" value="0.25" min="0" max="1" low="0.3" high="0.7" optimum="1">25%</meter>
+                    </p>
 
-            <canvas id="skillChart" width="300" height="150">Skills bar chart</canvas>
-            <script>
-                const sc = document.getElementById('skillChart');
-                const sctx = sc.getContext('2d');
-                const skills = [
-                    { label: 'HTML', value: 85 },
-                    { label: 'Python', value: 75 },
-                    { label: 'C++', value: 70 },
-                    { label: 'JS', value: 25 }
-                ];
-                const barWidth = 50;
-                const gap = 25;
-                skills.forEach((skill, i) => {
-                    const x = i * (barWidth + gap) + 10;
-                    const barHeight = skill.value * 1.3;
-                    const y = 150 - barHeight - 20;
-                    sctx.fillStyle = '#1f5fa8';
-                    sctx.fillRect(x, y, barWidth, barHeight);
-                    sctx.fillStyle = '#000';
-                    sctx.font = '11px Helvetica';
-                    sctx.textAlign = 'center';
-                    sctx.fillText(skill.label, x + barWidth / 2, 145);
-                    sctx.fillText(skill.value + '%', x + barWidth / 2, y - 4);
-                });
-            </script>
+                    <canvas id="skillChart" width="300" height="150">Skills bar chart</canvas>
+                    <script>
+                        const sc = document.getElementById('skillChart');
+                        const sctx = sc.getContext('2d');
+                        const skills = [
+                            { label: 'HTML', value: 85 },
+                            { label: 'Python', value: 75 },
+                            { label: 'C++', value: 70 },
+                            { label: 'JS', value: 25 }
+                        ];
+                        const barWidth = 50;
+                        const gap = 25;
+                        skills.forEach((skill, i) => {
+                            const x = i * (barWidth + gap) + 10;
+                            const barHeight = skill.value * 1.3;
+                            const y = 150 - barHeight - 20;
+                            sctx.fillStyle = '#1f5fa8';
+                            sctx.fillRect(x, y, barWidth, barHeight);
+                            sctx.fillStyle = '#000';
+                            sctx.font = '11px Helvetica';
+                            sctx.textAlign = 'center';
+                            sctx.fillText(skill.label, x + barWidth / 2, 145);
+                            sctx.fillText(skill.value + '%', x + barWidth / 2, y - 4);
+                        });
+                    </script>
+                </div>
 
-            <h3>My Learning Roadmap</h3>
-            <ol type="1">
-                <li>HTML structure and content</li>
-                <li>CSS layout and design</li>
-                <li>JavaScript and the DOM</li>
-                <li>PHP and databases</li>
-                <li>Deploy my portfolio online</li>
-            </ol>
+                <div>
+                    <h3>My Learning Roadmap</h3>
+                    <ol type="1">
+                        <li>HTML structure and content</li>
+                        <li>CSS layout and design</li>
+                        <li>JavaScript and the DOM</li>
+                        <li>PHP and databases</li>
+                        <li>Deploy my portfolio online</li>
+                    </ol>
+                </div>
 
-            <h3>Tools I Use</h3>
-            <dl>
-                <dt>VS Code</dt>
-                <dd>The code editor I use for every lab.</dd>
-                <dt>Chrome DevTools</dt>
-                <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-                <dt>Git and GitHub</dt>
-                <dd>Saves versions of my code and shares my projects online.</dd>
-            </dl>
+                <div>
+                    <h3>Tools I Use</h3>
+                    <dl>
+                        <dt>VS Code</dt>
+                        <dd>The code editor I use for every lab.</dd>
+                        <dt>Chrome DevTools</dt>
+                        <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+                        <dt>Git and GitHub</dt>
+                        <dd>Saves versions of my code and shares my projects online.</dd>
+                    </dl>
+                </div>
+            </div>
         </section>
 
         <section id="projects">
             <h2>Projects</h2>
-            <article class="card">
-                <h3>Simple Calculator</h3>
-                <img class="screenshot" src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
-                <p>A calculator that adds, subtracts, multiplies and divides.</p>
-            </article>
+            <div class="project-grid">
+                <article class="card">
+                    <h3>Simple Calculator</h3>
+                    <img class="screenshot" src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42" width="400" height="250">
+                    <p>A calculator that adds, subtracts, multiplies and divides.</p>
+                </article>
 
-            <article class="card">
-                <h3>Library Management System <span class="badge">New</span></h3>
-                <img class="screenshot" src="images/project-library.png" alt="Screenshot of the Library Management System console" width="400" height="250">
-                <p>A console program for borrowing and returning books.</p>
-            </article>
+                <article class="card">
+                    <h3>Library Management System <span class="badge">New</span></h3>
+                    <img class="screenshot" src="images/project-library.png" alt="Screenshot of the Library Management System console" width="400" height="250">
+                    <p>A console program for borrowing and returning books.</p>
+                </article>
 
-            <article class="card">
-                <h3>My First Program</h3>
-                <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
+                <article class="card">
+                    <h3>My First Program</h3>
+                    <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
 <pre><code># this loop prints a greeting three times, once for each value of i
 for i in range(3):
     print("Hello", i)
 </code></pre>
 
-                <p>In C++, my first program looked like this:</p>
+                    <p>In C++, my first program looked like this:</p>
 <pre><code>#include &lt;iostream&gt;
 
 int main() {
@@ -203,7 +214,8 @@ int main() {
     return 0;
 }
 </code></pre>
-            </article>
+                </article>
+            </div>
 
             <p><a href="projects.html">See all my projects →</a></p>
         </section>
